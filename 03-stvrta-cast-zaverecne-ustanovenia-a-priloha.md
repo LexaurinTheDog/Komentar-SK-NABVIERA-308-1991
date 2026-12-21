@@ -50,7 +50,7 @@ Dnes má § 23 už prevažne historický význam, pretože konania začaté pred
 >
 > 3. zákon Slovenskej národnej rady č. 192/1992 Zb. o registrácii cirkví a náboženských spoločností.
 
-Ustanovenie § 24 je zrušovacím ustanovením. Zrušuje tri predpisy, ktoré upravovali vzťah štátu a cirkví pred prijatím tohto zákona alebo súbežne s ním:
+Ustanovenie § 24 je zrušovacím ustanovením. Zrušuje tri predpisy o vzťahu štátu a cirkví – dva z obdobia pred prijatím tohto zákona a jeden (bod 3) prijatý až neskôr:
 1. zákon č. 217/1949 Zb., ktorým sa zriaďuje Štátny úrad pre cirkevné veci;
 2. vládne nariadenie č. 228/1949 Zb. o pôsobnosti a organizácii Štátneho úradu pre cirkevné veci v znení neskorších predpisov;
 3. zákon Slovenskej národnej rady č. 192/1992 Zb. o registrácii cirkví a náboženských spoločností.
