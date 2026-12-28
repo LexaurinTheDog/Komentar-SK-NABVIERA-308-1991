@@ -20,6 +20,11 @@ Odsek 2 uložil týmto cirkvám povinnosť oznámiť registrujúcemu orgánu v l
 
 Príklad: Cirkev uvedená v prílohe chce zmeniť svoj názov. Hoci nikdy neprešla registračným konaním, je registrovaná na základe § 22 ods. 1, a preto musí zmenu názvu zaregistrovať podľa § 18.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1MCdo/9/2010](https://obcan.justice.sk/content/public/item/c565b5ac-6d4b-4401-a91a-2cbeaffa4f82) — 24. 3. 2015 · [karta rozhodnutia](judikatura/NS-SR-1MCdo-9-2010.md)
+  > „Medzi štátom registrované cirkvi so sídlom v Slovenskej republike patrí Rímskokatolícka cirkev v Slovenskej republike (porovnaj § 22 ods. 1 zák. č. 308/1991 Zb. o slobode náboženskej viery a postavení cirkví a náboženských spoločností, a prílohu tohto zákona obsahujúcu zoznam cirkví a náboženských spoločností, ktoré na základe zákona alebo na základe súhlasu štátu pôsobia na území Slovenskej republiky).“
+
 ### § 23 — Prechodné ustanovenie k úpravám účinným od 1. marca 2017
 
 **Znenie predpisu:**

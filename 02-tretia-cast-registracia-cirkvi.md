@@ -117,6 +117,12 @@ Odsek 2 vyžaduje, aby sa názov cirkvi líšil od názvu právnickej osoby, kto
 
 Príklad: Stanovy, ktoré neurčujú, ako sa vymenuje likvidátor pri zániku cirkvi, nespĺňajú § 13 ods. 1 písm. e); registrujúci orgán vyzve na ich doplnenie podľa § 14.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [6Sžk/33/2020](https://obcan.justice.sk/content/public/item/ea884218-2d99-478f-b106-15cf12d1db8f) — 3. 4. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Sžk-33-2020.md)
+  > „K námietke žalobcu, že správne orgány svoj záver o tom, že CKSS nespĺňa pojmové znaky cirkvi odvodili z článku 6 Stanov aj napriek tomu, že podľa § 13 ods. 1 zákona č. 308/ 1991 Zb. nie je podstatnou náležitosťou základného dokumentu zakladanej cirkvi definícia členstva v cirkvi, … najvyšší správny súd uvádza, že otázku členstva je potrebné chápať vo svetle § 4 ods. 1 zákona č. 308/1991 Zb. Svojou podstatou je každá cirkev organizovanou skupinou (spoločenstvom), ktorá združuje svojich členov na duchovnej úrovni. Jedná sa o spojené nádoby. Teda k základným znakom každej cirkvi treba priradiť aj členstvo v cirkvi.“
+  *Poznámka:* Aktuálne znenie § 13 ods. 1 písm. h) výslovne vyžaduje, aby zo základného dokumentu boli zrejmé práva a povinnosti členov hlásiacich sa k cirkvi alebo náboženskej spoločnosti.
+
 ### § 14
 
 **Znenie predpisu:**
@@ -141,6 +147,11 @@ Podľa § 18 ods. 2 sa § 14 obdobne použije aj pri registrácii zmien údajov.
 
 Príklad: Splnomocnencovi bola výzva doručená 10. marca a registrujúci orgán určil mesačnú lehotu. Ak do jej uplynutia splnomocnenec chýbajúce stanovy nepredloží, registrujúci orgán konanie zastaví; prípravný orgán môže neskôr podať nový návrh.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [6Sžk/33/2020](https://obcan.justice.sk/content/public/item/ea884218-2d99-478f-b106-15cf12d1db8f) — 3. 4. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Sžk-33-2020.md)
+  > „V tejto súvislosti najvyšší správny súd uvádza, že príslušný registrujúci orgán v rámci registračného konania po preskúmaní splnenia procesných podmienok (ich nesplnenie má za následok zastavenie registračného konania podľa § 14 ods. 3 zákona č. 308/1991 Zb. za splnenia podmienok plynúcich z § 14 ods. 1 menovaného zákona) pristupuje k materiálnemu (prípadne meritórnemu) prieskumu podmienok, splnenie ktorých je nevyhnutné, aby registrujúci orgán príslušnému návrhu vyhovel a podľa § 16 ods. 1 zákona cirkev, o ktorú v konkrétnom konaní sa jedná, zaregistroval.“
+
 ### § 15
 
 **Znenie predpisu:**
@@ -163,6 +174,13 @@ Pojmy ako „verejný poriadok“, „mravnosť“ či „zásady ľudskosti a z
 Ustanovenie § 15 nadväzuje na kvantitatívnu podmienku podľa § 11: registrácia predpokladá splnenie oboch. Zákon výslovne v § 16 ods. 1 odkazuje len na podmienky „uvedené v § 15“; keďže § 15 zahŕňa súlad „s týmto zákonom“, posúdenie súladu s § 11 až § 13 je jeho súčasťou.
 
 Príklad: Návrh spĺňa formálne náležitosti, z učenia však vyplýva povinnosť členov odmietať akúkoľvek lekársku starostlivosť pre deti. Registrujúci orgán musí posúdiť, či takáto činnosť ohrozuje zdravie a práva iných osôb v zmysle § 15.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [6Sžk/33/2020](https://obcan.justice.sk/content/public/item/ea884218-2d99-478f-b106-15cf12d1db8f) — 3. 4. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Sžk-33-2020.md)
+  > „Druhý dôvod, pre ktorý registrujúci orgán nevyhovel príslušnému návrhu na registráciu CKSS bol založený na zistení, že založenie a činnosť CKSS je v rozpore so zásadami ľudskosti a znášanlivosti, čím CKSS nesplnila jednu zo základných materiálnych podmienok plynúcich z § 15 zákona č. 308/1991 Zb.“
+  >
+  > „Zásadnou je skutočnosť, že tieto prejavy boli badateľné, identifikované, neboli ojedinelé a prekračovali rozumný rámec kritického postoja vo vzťahu k iným registrovaným cirkvám, čo napokon viedlo k nevyhnutnému záveru čo do materiálneho splnenia podmienky potrebnej na registráciu v súlade s § 15 zákona č. 308/ 1991 Zb.“
 
 ### § 16
 
@@ -230,6 +248,13 @@ Ustanovenie neupravuje oznamovanie registrácie zmien podľa § 18 štatistické
 
 Príklad: Rozhodnutie o registrácii nadobudne právoplatnosť 5. mája. Registrujúci orgán ho musí oznámiť štatistickému úradu najneskôr 15. mája; zároveň cirkev a jej útvary s právnou subjektivitou zapíše do evidencie podľa odseku 1.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [7Cdo/11/2016](https://www.nsud.sk/data/att/499/569459.693e4b.pdf) — 26. 7. 2017, uznesenie · [karta rozhodnutia](judikatura/NS-SR-7Cdo-11-2016.md)
+  > „Ministerstvo kultúry vedie evidenciu všetkých právnických osôb, ktoré odvodzujú svoju právnu subjektivitu od cirkví a náboženských spoločností, ak nepodliehajú inej evidencii alebo registrácii. … S prihliadnutím aj na ustanovenia čl. 1 Základnej zmluvy medzi Slovenskou republikou a Svätou stolicou (publikovanou 23. augusta 2001 pod č. 326/2001 Z.z.) i článku 1 Zmluvy medzi Slovenskou republikou a registrovanými cirkvami a náboženskými spoločnosťami (publikovanou 18. mája 2002 pod č. 250/2002 Z.z.) má predmetná evidencia cirkevných právnických osôb ministerstvom kultúry deklaratórny charakter a nie konštitutívny, ako je to u iných registrov, kde právnická osoba vzniká alebo zaniká zápisom do príslušného registra.“
+  >
+  > „Z uvedeného vyplýva, že evidovanie zmien v evidencii vedenej podľa § 19 zákona č. 308/1991 Zb., či už ide o zápis do evidencie, zmenu údajov v registri, alebo vyradenie z evidencie, nie sú automaticky zmenami údajov registrovaných cirkví a náboženských spoločností, na ktoré by nevyhnutne bola potrebná registrácia podľa § 18 cit. zákona.“
+
 ### § 20
 
 **Znenie predpisu:**
@@ -272,3 +297,8 @@ Vo všetkom ostatnom sa postupuje podľa všeobecných predpisov o správnom kon
 Výraz „konanie podľa tohto zákona“ zahŕňa aj vedenie evidencie podľa § 19 ods. 1 len v rozsahu, v akom sa v jeho rámci rozhoduje o právach alebo povinnostiach; samotný zápis údajov je skôr úkonom evidenčnej povahy.
 
 Príklad: Prípravný orgán nesúhlasí s odmietnutím registrácie. Zákon o slobode náboženskej viery opravný prostriedok neupravuje, preto sa podľa § 21 postupuje podľa všeobecných predpisov o správnom konaní.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [6Sžk/33/2020](https://obcan.justice.sk/content/public/item/ea884218-2d99-478f-b106-15cf12d1db8f) — 3. 4. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Sžk-33-2020.md)
+  > „Jedným zo základných atribútov zákonnosti rozhodnutia je jeho preskúmateľnosť, pretože len ak je rozhodnutie náležite a v súlade s procesnými normami odôvodnené, možno preskúmať a posúdiť, či bolo vydané v súlade so zákonom. Aj v konaní podľa zákona č. 308/1991 Zb. bolo povinnosťou správnych orgánov dôsledne postupovať podľa Správneho poriadku (§ 21 zákona č. 308/1991 Zb.).“

@@ -94,6 +94,17 @@ Odsek 5 umožňuje štátu uzatvárať s cirkvami a náboženskými spoločnosť
 
 Príklad: Spoločenstvo veriacich, ktoré nesplní podmienky registrácie podľa § 11, môže naďalej konať bohoslužby (§ 1 ods. 1), nemôže však vystupovať ako cirkev s právnou subjektivitou podľa tohto zákona.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [6Sžk/33/2020](https://obcan.justice.sk/content/public/item/ea884218-2d99-478f-b106-15cf12d1db8f) — 3. 4. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Sžk-33-2020.md)
+  > „V tomto smere najvyšší správny súd zastáva názor, že primárne organizačný, inštitucionálny rámec tej-ktorej náboženskej organizácie domáhajúcej sa registrácie je kľúčovým definičným znakom vyjadrujúcim určitý a na účely registrácie potrebný vyšší stupeň jednoty, vnútornej súdržnosti a navonok vo vzťahu k spoločnosti prejavovanej vo forme jedného celistvého subjektu s jasne nastavenými pravidlami a inštitucionálnym systémom.“
+  >
+  > „Zákonodarca teda pri formulovaní danej zákonnej dikcie zohľadňuje skutočnosť, že cirkvi a náboženské spoločnosti môžu existovať vo faktickej rovine bez ohľadu na to, či sú alebo nie sú registrované. Význam registrácie cirkvi alebo náboženského spoločenstva spočíva primárne v tom, že existujúce cirkvi doposiaľ neregistrované sa registráciou stávajú právnymi subjektmi s uznaným právnym statusom cirkvi a náboženskej spoločnosti (získajú de iure postavenie nového samostatného právneho subjektu).“
+- *NS SR* [1Cdo/192/2017](https://www.nsud.sk/data/att/0ac/503235.92a094.pdf) — 28. 4. 2021, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Cdo-192-2017.md)
+  > „Registrované cirkvi a náboženské spoločnosti sú osobitným druhom právnických osôb, ktoré okrem svojho osobitného postavenia (podľa článku 24 Ústavy) požívajú aj ďalšie práva priznané právnickým osobám.“
+  >
+  > „Právnická osoba, ktorá odvodzuje svoju právnu subjektivitu od cirkvi alebo náboženskej spoločnosti, je predovšetkým organizačná zložka cirkvi alebo náboženskej spoločnosti, združenie cirkví alebo náboženských spoločností a komunita, rehoľa, spoločnosť a obdobné spoločenstvo, ak má právnu subjektivitu podľa vnútorných predpisov cirkvi alebo náboženskej spoločnosti.“
+
 ### § 5
 
 **Znenie predpisu:**
@@ -182,6 +193,11 @@ Viaceré oprávnenia zákon výslovne podmieňuje súladom so všeobecne záväz
 Odsek 2 je všeobecnou obmedzujúcou klauzulou. Výkon činností nesmie byť v rozpore s ústavou a nesmie ohrozovať bezpečnosť občanov, verejný poriadok, zdravie a mravnosť, práva a slobody druhých, nezávislosť a územnú celistvosť štátu. Ide o uzavretý výpočet dôvodov. Tie isté hodnoty skúma registrujúci orgán pri registrácii podľa § 15. Porušenie odseku 2 môže byť dôvodom na konanie o zrušení registrácie podľa § 20, pretože cirkev by konala v rozpore so zákonom.
 
 Príklad: Cirkev organizuje púť po verejných komunikáciách. Podľa písm. f) ju nemusí oznamovať ako zhromaždenie; ak by však konanie púte ohrozovalo bezpečnosť účastníkov alebo verejný poriadok, uplatní sa hranica podľa odseku 2.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [6Sžk/33/2020](https://obcan.justice.sk/content/public/item/ea884218-2d99-478f-b106-15cf12d1db8f) — 3. 4. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Sžk-33-2020.md)
+  > „vlastné interné predpisy túto podmienku je potrebné chápať v kontexte na § 6 ods. 1 písm. b/ zákona č. 308/1991 Zb., podľa ktorého cirkvi môžu na plnenie svojho poslania najmä vydávať vnútorné predpisy, pokiaľ nie sú v rozpore so všeobecne záväznými právnymi predpismi. Jedná sa o akty majúce podobu interných aktov prijatých autonómnym orgánom príslušnej cirkvi. Úloha takýchto interných aktov spočíva v úprave „vnútorného života“ tej ktorej cirkvi a primárne v regulácii vnútorných vzťahov medzi jednotlivými členmi vo vzťahu k cirkvi, medzi jednotlivými členmi navzájom a jednak k ostatným subjektom práva navonok.“
 
 ### § 7
 
