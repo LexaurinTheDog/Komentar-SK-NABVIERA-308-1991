@@ -6,7 +6,7 @@ Tento priečinok obsahuje rozhodnutia citované v komentári — 4 rozhodnutia, 
 
 | Súd | Sp. zn. | Dátum | Forma | Citované pri | Súbor |
 |---|---|---|---|---|---|
-| NS SR | [1Cdo/192/2017](NS-SR-1Cdo-192-2017.md) | 28. 4. 2021 | rozsudok | § 4 | [NS-SR-1Cdo-192-2017.md](NS-SR-1Cdo-192-2017.md) |
+| NS SR | [1Cdo/192/2017](NS-SR-1Cdo-192-2017.md) | 28. 4. 2021 | uznesenie | § 4 | [NS-SR-1Cdo-192-2017.md](NS-SR-1Cdo-192-2017.md) |
 | NS SR | [1MCdo/9/2010](NS-SR-1MCdo-9-2010.md) | 24. 3. 2015 |  | § 22 | [NS-SR-1MCdo-9-2010.md](NS-SR-1MCdo-9-2010.md) |
 | NS SR | [7Cdo/11/2016](NS-SR-7Cdo-11-2016.md) | 26. 7. 2017 | uznesenie | § 19 | [NS-SR-7Cdo-11-2016.md](NS-SR-7Cdo-11-2016.md) |
 | NSS SR | [6Sžk/33/2020](NSS-SR-6Sžk-33-2020.md) | 3. 4. 2023 | rozsudok | § 4; § 6; § 15; § 13; § 21; § 14 | [NSS-SR-6Sžk-33-2020.md](NSS-SR-6Sžk-33-2020.md) |
